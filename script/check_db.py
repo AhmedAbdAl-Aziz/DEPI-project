@@ -1,4 +1,3 @@
-from mongo_test import collection
+from mongo_test import print_recent_cves
 
-for doc in collection.find().limit(10):
-    print(doc)
+print_recent_cves()
